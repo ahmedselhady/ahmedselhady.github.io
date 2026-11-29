@@ -4,46 +4,58 @@
     "medium": "photo",
     "caption": "Grand Masjid of Cordova مسجد قرطبة الكبير",
     "location": "Córdoba, Spain",
+    "album": "Córdoba",
+    "albumCover": false,
     "tags": [
       "Cordoba",
       "architecture",
       "Spain"
-    ],
-    "album": "Córdoba"
+    ]
   },
   {
     "image": "/blogs/photos/ibn_rushd.jpg",
     "medium": "photo",
     "caption": "Ibn Rushd Statue, Cordova",
     "location": "Córdoba, Spain",
+    "album": "Córdoba",
+    "albumCover": false,
     "tags": [
       "Cordoba",
       "history",
       "portrait"
-    ],
-    "album": "Córdoba"
+    ]
   },
   {
     "image": "/blogs/photos/almodavar.jpg",
     "medium": "photo",
     "caption": "Al Modavar Castle, Cordova",
     "location": "Córdoba, Spain",
+    "album": "Córdoba",
+    "albumCover": false,
     "tags": [
       "Cordoba",
       "architecture",
       "travel"
-    ],
-    "album": "Córdoba"
+    ]
   },
   {
     "image": "/blogs/photos/pirate_ship_seville.jpg",
     "medium": "photo",
     "caption": "Ship, Seville",
     "location": "Seville, Spain",
+    "albumCover": false,
     "tags": [
       "Seville",
       "travel",
       "boats"
     ]
+  },
+  {
+    "image": "/blogs/photos/img6378.jpeg",
+    "medium": "photo",
+    "caption": "Temple of Apollo, Pompeii",
+    "location": "Pompeii, Napoli",
+    "album": "Pompeii",
+    "albumCover": true
   }
 ]
