@@ -28,7 +28,7 @@ function webUrl(value) {
 const navLinks = [...document.querySelectorAll("nav a")];
 const routes = new Set(navLinks.map(link => link.hash.slice(1)));
 const oldRoutes = new Map([["news", "home"], ["publications", "home"], ["blog", "notes"], ["personal", "home"]]);
-let currentPage;
+let currentRoute;
 
 const noteTabs = [
   { id: "all", label: "All", notes: noteTopics.flatMap(topic => topic.notes) },
@@ -50,13 +50,15 @@ function showPage() {
     const topic = hash.split("/")[1];
     selectTopic(noteTabs.some(item => item.id === topic) ? topic : "all");
   }
-  if (currentPage && currentPage !== page) {
+  const route = page === "photography" ? hash : page;
+  if (page === "photography") renderGallery();
+  if (currentRoute && currentRoute !== route) {
     window.scrollTo(0, 0);
     byId("main").focus({ preventScroll: true });
   }
   const heading = byId(`page-${page}`).querySelector("h1").innerText;
   document.title = page === "home" ? profile.shortName : `${heading.replace(/\s+/g, " ")} · ${profile.shortName}`;
-  currentPage = page;
+  currentRoute = route;
 }
 
 byId("brand-name").textContent = profile.shortName;
@@ -394,8 +396,6 @@ byId("note-tabs").addEventListener("keydown", event => {
   tabs[to].focus();
 });
 selectTopic(noteTabs[0].id);
-window.addEventListener("hashchange", showPage);
-showPage();
 
 const gallery = byId("gallery");
 const galleryStatus = byId("gallery-status");
@@ -444,17 +444,73 @@ function makeArtwork(item) {
   return button;
 }
 
+function albumPath(name) {
+  return `photography/album/${encodeURIComponent(name)}`;
+}
+
+function makeAlbum(name, items) {
+  const card = element("a", "artwork album-card");
+  card.href = `#${albumPath(name)}`;
+  const cover = element("img");
+  cover.src = items[0].url;
+  cover.alt = "";
+  cover.loading = "lazy";
+  const text = element("span", "art-text");
+  text.append(
+    element("span", "art-caption", name),
+    element("span", "album-count", `${items.length} ${items.length === 1 ? "item" : "items"}`),
+  );
+  card.append(element("span", "art-location album-badge", "Album"), cover, text);
+  return card;
+}
+
 function renderGallery() {
-  const visible = (artwork || []).filter(item => medium === "all" || item.medium === medium);
-  const cards = visible.map(makeArtwork);
+  const route = location.hash.slice(1);
+  const viewingAlbum = route.startsWith("photography/album/");
+  const items = artwork || [];
+  const albumItems = viewingAlbum ? items.filter(item => item.album && albumPath(item.album) === route) : [];
+  const album = albumItems[0]?.album;
+  byId("gallery-back").hidden = !viewingAlbum;
+  byId("gallery-filters").hidden = viewingAlbum;
+  byId("gallery-overview-title").hidden = viewingAlbum;
+  const albumTitle = byId("gallery-album-title");
+  albumTitle.hidden = !viewingAlbum;
+  albumTitle.textContent = album || "Album";
+  if (viewingAlbum) document.title = `${albumTitle.textContent} · ${profile.shortName}`;
+
+  const cards = [];
+  if (viewingAlbum) {
+    cards.push(...albumItems.map(makeArtwork));
+  } else {
+    const visible = items.filter(item => medium === "all" || (medium === "album" ? item.album : item.medium === medium));
+    const albums = new Map();
+    for (const item of visible) {
+      if (!item.album) continue;
+      if (!albums.has(item.album)) albums.set(item.album, []);
+      albums.get(item.album).push(item);
+    }
+    for (const item of visible) {
+      if (!item.album) {
+        cards.push(makeArtwork(item));
+        continue;
+      }
+      if (albums.has(item.album)) {
+        cards.push(makeAlbum(item.album, albums.get(item.album)));
+        albums.delete(item.album);
+      }
+    }
+  }
+
   galleryLayout.disconnect();
   gallery.replaceChildren(...cards);
   for (const card of cards) galleryLayout.observe(card);
-  galleryStatus.hidden = visible.length > 0;
+  galleryStatus.hidden = cards.length > 0;
   galleryStatus.textContent = galleryError ? "The gallery is unavailable right now."
     : !artwork ? "Loading gallery…"
-      : medium === "drawing" ? "No pencil drawings have been added yet."
-        : medium === "photo" ? "No photographs have been added yet." : "No artwork has been added yet.";
+      : viewingAlbum ? "This album is unavailable."
+        : medium === "album" ? "No albums have been added yet."
+          : medium === "drawing" ? "No pencil drawings have been added yet."
+          : medium === "photo" ? "No photographs have been added yet." : "No artwork has been added yet.";
 }
 
 for (const button of galleryFilters) {
@@ -471,7 +527,8 @@ read("blogs/photos/index.json").then(items => {
     const path = item.image || (item.file && `blogs/photos/${item.file}`);
     const url = webUrl(path?.replace(/^\/blogs\//, "blogs/"));
     if (!url) return [];
-    return [{ ...item, url, medium: item.medium === "drawing" ? "drawing" : "photo" }];
+    const album = typeof item.album === "string" ? item.album.trim() : "";
+    return [{ ...item, url, album, medium: item.medium === "drawing" ? "drawing" : "photo" }];
   });
 }).catch(() => { galleryError = true; }).finally(renderGallery);
 
@@ -479,3 +536,6 @@ for (const dialog of [lightbox, noteViewer]) {
   dialog.querySelector(".viewer-close").addEventListener("click", () => dialog.close());
   dialog.addEventListener("click", event => { if (event.target === dialog) dialog.close(); });
 }
+
+window.addEventListener("hashchange", showPage);
+showPage();

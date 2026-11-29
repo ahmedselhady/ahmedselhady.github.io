@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="site.css?v=11">
-  <script type="module" src="site.js?v=10"></script>
+  <link rel="stylesheet" href="site.css?v=12">
+  <script type="module" src="site.js?v=11"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -83,14 +83,16 @@
       <div id="note-panels"></div>
     </section>
     <section id="page-photography" class="page" aria-labelledby="gallery-title" hidden>
+      <a class="gallery-back" id="gallery-back" href="#photography" hidden>Back to gallery</a>
       <div class="page-heading gallery-heading">
-        <h1 id="gallery-title">Photography <em>&amp;</em><br>Pencil Drawings</h1>
+        <h1 id="gallery-title"><span id="gallery-overview-title">Photography <em>&amp;</em><br>Pencil Drawings</span><span id="gallery-album-title" hidden></span></h1>
         <a class="button secondary" href="https://app.pagescms.org/" target="_blank" rel="noopener" aria-label="Upload a photo or drawing through Pages CMS">Upload photo or drawing</a>
       </div>
-      <div class="gallery-filters" role="group" aria-label="Filter artworks">
+      <div class="gallery-filters" id="gallery-filters" role="group" aria-label="Filter artworks">
         <button type="button" data-medium="all" aria-pressed="true">All</button>
         <button type="button" data-medium="photo" aria-pressed="false">Photography</button>
         <button type="button" data-medium="drawing" aria-pressed="false">Pencil Drawings</button>
+        <button type="button" data-medium="album" aria-pressed="false">Album</button>
       </div>
       <p id="gallery-status" role="status">Loading gallery…</p>
       <div class="gallery" id="gallery"></div>
