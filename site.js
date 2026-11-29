@@ -448,11 +448,11 @@ function albumPath(name) {
   return `photography/album/${encodeURIComponent(name)}`;
 }
 
-function makeAlbum(name, items) {
+function makeAlbum(name, items, coverItem) {
   const card = element("a", "artwork album-card");
   card.href = `#${albumPath(name)}`;
   const cover = element("img");
-  cover.src = items[0].url;
+  cover.src = coverItem.url;
   cover.alt = "";
   cover.loading = "lazy";
   const text = element("span", "art-text");
@@ -483,6 +483,12 @@ function renderGallery() {
     cards.push(...albumItems.map(makeArtwork));
   } else {
     const visible = items.filter(item => medium === "all" || (medium === "album" ? item.album : item.medium === medium));
+    const albumCovers = new Map();
+    for (const item of items) {
+      if (item.album && (!albumCovers.has(item.album) || (item.albumCover === true && albumCovers.get(item.album).albumCover !== true))) {
+        albumCovers.set(item.album, item);
+      }
+    }
     const albums = new Map();
     for (const item of visible) {
       if (!item.album) continue;
@@ -495,7 +501,7 @@ function renderGallery() {
         continue;
       }
       if (albums.has(item.album)) {
-        cards.push(makeAlbum(item.album, albums.get(item.album)));
+        cards.push(makeAlbum(item.album, albums.get(item.album), albumCovers.get(item.album)));
         albums.delete(item.album);
       }
     }

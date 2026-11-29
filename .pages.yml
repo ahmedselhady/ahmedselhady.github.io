@@ -72,6 +72,9 @@ content:
       - name: album
         label: Album name (optional)
         type: string
+      - name: albumCover
+        label: Use as album cover
+        type: boolean
       - name: tags
         type: string
         list: true
