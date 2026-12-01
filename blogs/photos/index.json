@@ -266,5 +266,83 @@
     "location": "Pompeii",
     "album": "Pompeii",
     "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/budapest0.jpg",
+    "medium": "photo",
+    "caption": "Buda, Cuda, woulda",
+    "location": "Budapest",
+    "album": "EMNLP-2026 @ Budapest",
+    "albumCover": true
+  },
+  {
+    "image": "/blogs/photos/budapest.jpg",
+    "medium": "photo",
+    "location": "Budapest",
+    "album": "Budapest",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/budapest1.jpg",
+    "medium": "photo",
+    "location": "Budapest",
+    "album": "Budapest",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/budapest2.jpg",
+    "medium": "photo",
+    "location": "Budapest",
+    "album": "Budapest",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/budapest3.jpg",
+    "medium": "photo",
+    "location": "Budapest",
+    "album": "Budapest",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/budapest4.jpg",
+    "medium": "photo",
+    "location": "Budapest",
+    "album": "Budapest",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/budapest10.jpg",
+    "medium": "photo",
+    "location": "Parlement, Budapest",
+    "album": "Budapest",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/budapest11.jpg",
+    "medium": "photo",
+    "location": "Parliment, Budapest",
+    "album": "Budapest",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/parlement.jpg",
+    "medium": "photo",
+    "location": "Parlement, Budapest",
+    "album": "Budapest",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/budapest8.jpg",
+    "medium": "photo",
+    "location": "Budapest",
+    "album": "Budapest",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/budapest7.jpg",
+    "medium": "photo",
+    "location": "Budapest",
+    "album": "Budapest",
+    "albumCover": false
   }
 ]
