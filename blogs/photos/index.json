@@ -4,46 +4,267 @@
     "medium": "photo",
     "caption": "Grand Masjid of Cordova مسجد قرطبة الكبير",
     "location": "Córdoba, Spain",
+    "album": "Córdoba",
+    "albumCover": false,
     "tags": [
       "Cordoba",
       "architecture",
       "Spain"
-    ],
-    "album": "Córdoba"
+    ]
   },
   {
     "image": "/blogs/photos/ibn_rushd.jpg",
     "medium": "photo",
     "caption": "Ibn Rushd Statue, Cordova",
     "location": "Córdoba, Spain",
+    "album": "Córdoba",
+    "albumCover": false,
     "tags": [
       "Cordoba",
       "history",
       "portrait"
-    ],
-    "album": "Córdoba"
+    ]
   },
   {
     "image": "/blogs/photos/almodavar.jpg",
     "medium": "photo",
     "caption": "Al Modavar Castle, Cordova",
     "location": "Córdoba, Spain",
+    "album": "Córdoba",
+    "albumCover": false,
     "tags": [
       "Cordoba",
       "architecture",
       "travel"
-    ],
-    "album": "Córdoba"
+    ]
   },
   {
     "image": "/blogs/photos/pirate_ship_seville.jpg",
     "medium": "photo",
     "caption": "Ship, Seville",
     "location": "Seville, Spain",
+    "albumCover": false,
     "tags": [
       "Seville",
       "travel",
       "boats"
     ]
+  },
+  {
+    "image": "/blogs/photos/img6378.jpeg",
+    "medium": "photo",
+    "caption": "Temple of Apollo, Pompeii",
+    "location": "Pompeii, Napoli",
+    "album": "Pompeii",
+    "albumCover": true
+  },
+  {
+    "image": "/blogs/photos/pompeii-mount-vesuvus.jpg",
+    "medium": "photo",
+    "caption": "It is haunting how far is the mountain, yet no one could escape!",
+    "location": "Mountain Vesuvius, Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/pompeii-no-escape2.jpg",
+    "medium": "photo",
+    "caption": "No Escape from Vesuvius",
+    "location": "Mountain Vesuvius, Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/pompeii-4.jpg",
+    "medium": "photo",
+    "caption": "Nothing but ruins وعز من قال \"هل تسمع لهم ركزا\"",
+    "location": "Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/pompeii-amphitheater3.jpg",
+    "medium": "photo",
+    "location": "Amphitheater Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/pompeii-amphitheater1.jpg",
+    "medium": "photo",
+    "location": "Amphitheater, Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/remodelling-d-lucretii-satrii-valentes3.jpg",
+    "medium": "photo",
+    "caption": "Near the house of Venus. It is believed the (corrupt) owner merchant  D. Lucretii Satrii Valentes was remodelling the house when the crisis happened, the house lived and no one  did",
+    "location": "The House of Venus in the Shell, Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/lost-in-history.jpg",
+    "medium": "photo",
+    "caption": "Now and then. Mount. Vesuvius at the horizon.",
+    "location": "Road to Napoli, Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/pompeii-amphitheater.jpg",
+    "medium": "photo",
+    "location": "Amphotheater, Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/pompeii-2.jpg",
+    "medium": "photo",
+    "caption": "Modern Pompeii",
+    "location": "Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/unfinished-remodeling-d-lucretii-satrii-valentes1.jpg",
+    "medium": "photo",
+    "caption": "The unfinished house of Venus in a Shell (Owned by tyrant merchant D. Lucretii Satrii Valentes)",
+    "location": "The House of Venus in the Shell, Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/unfinished-remodeling-d-lucretii-satrii-valentes.jpg",
+    "medium": "photo",
+    "caption": "The unfinished house of Venus in a Shell (Owned by tyrant merchant D. Lucretii Satrii Valentes)",
+    "location": "The House of Venus in the Shell, Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/unfinished-refurbishing-of-d-lucretii-satrii-valentes.jpg",
+    "medium": "photo",
+    "location": "The House of Venus in the Shell, Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/pompeii-venus-in-shell.jpg",
+    "medium": "photo",
+    "caption": "Venus in a Shell. A living painting, a dead tyrant owner!",
+    "location": "The House of Venus in the Shell, Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/pompeii-no-escape.jpg",
+    "medium": "photo",
+    "caption": "No escape from Mount. Vesuvius",
+    "location": "Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/pompeii-house-of-orchid.jpg",
+    "medium": "photo",
+    "caption": "House of Orchid",
+    "location": "Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/temple-of-jupiter-2.jpg",
+    "medium": "photo",
+    "caption": "Nothing was safe, not even their gods. ",
+    "location": "Temple of Jupiter, Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/temple-of-jupiter-1.jpg",
+    "medium": "photo",
+    "location": "Temple of Jupiter, Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/pompeii-basilica-3.jpg",
+    "medium": "photo",
+    "caption": "They had a court without justice",
+    "location": "Basilica, Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/pompeii-basilica1.jpg",
+    "medium": "photo",
+    "location": "Basilica, Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/pompeii-basilica.jpg",
+    "medium": "photo",
+    "location": "Basilica, Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/lost-city-of-pompeii.jpg",
+    "medium": "photo",
+    "caption": "A lost city...",
+    "location": "Highest Point in Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/pompeii-rubble-4.jpg",
+    "medium": "photo",
+    "caption": "I thought pompeii will be only rubble... what a view!",
+    "location": "Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/pompeii-rubble-3.jpg",
+    "medium": "photo",
+    "caption": "Ruins, perfectly preserved!",
+    "location": "Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/pompeii-merchent.jpg",
+    "medium": "photo",
+    "caption": "The house and tavern of Lucius Vetutius Placidus",
+    "location": "Thermopolium of Vetutius Placidus, Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/pompeii.jpg",
+    "medium": "photo",
+    "caption": "Lust and lost...it led them astray.",
+    "location": "Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/pompeii-rubble.jpg",
+    "medium": "photo",
+    "caption": "Ruins...",
+    "location": "Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
+  },
+  {
+    "image": "/blogs/photos/pompeii-rubble-1.jpg",
+    "medium": "photo",
+    "caption": "Ruins...all gone",
+    "location": "Pompeii",
+    "album": "Pompeii",
+    "albumCover": false
   }
 ]
