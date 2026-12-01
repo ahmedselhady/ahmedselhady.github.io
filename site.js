@@ -415,6 +415,15 @@ let artwork = null;
 let galleryError = false;
 let medium = "all";
 
+function makeLocationLabel(place) {
+  const label = element("span", "art-location");
+  label.append(
+    svg("0 0 24 24", "M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Zm-4.5 0a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"),
+    element("span", null, place),
+  );
+  return label;
+}
+
 function makeArtwork(item) {
   const button = element("button", "artwork");
   button.type = "button";
@@ -425,20 +434,16 @@ function makeArtwork(item) {
   img.loading = "lazy";
   img.decoding = "async";
   const text = element("span", "art-text");
+  if (item.location) text.append(makeLocationLabel(item.location));
   text.append(element("span", "art-caption", caption));
   button.append(img, text);
-  if (item.location) {
-    const location = element("span", "art-location");
-    location.append(
-      svg("0 0 24 24", "M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Zm-4.5 0a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"),
-      element("span", null, item.location),
-    );
-    button.prepend(location);
-  }
   button.addEventListener("click", () => {
     const preview = byId("lightbox-image");
     preview.src = item.url;
-    byId("lightbox-caption").textContent = [caption, item.location].filter(Boolean).join(" · ");
+    const details = byId("lightbox-caption");
+    details.replaceChildren();
+    if (item.location) details.append(makeLocationLabel(item.location));
+    details.append(element("p", null, caption));
     lightbox.showModal();
   });
   return button;
@@ -460,7 +465,7 @@ function makeAlbum(name, items, coverItem) {
     element("span", "art-caption", name),
     element("span", "album-count", `${items.length} ${items.length === 1 ? "item" : "items"}`),
   );
-  card.append(element("span", "art-location album-badge", "Album"), cover, text);
+  card.append(element("span", "album-badge", "Album"), cover, text);
   return card;
 }
 

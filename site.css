@@ -150,18 +150,19 @@ h1 { font: 600 clamp(2.5rem, 6.8vw, 5.4rem)/1 var(--display); letter-spacing: -.
 .gallery-back { display: inline-block; margin-bottom: 1rem; font-weight: 700; }
 .album-card { color: var(--ink); text-decoration: none; }
 .album-card img { aspect-ratio: 4/3; object-fit: cover; }
-.album-badge { background: var(--strong); color: white; }
+.album-badge { position: absolute; top: .65rem; inset-inline-start: .65rem; padding: .32rem .58rem; border-radius: 999px; background: var(--strong); color: white; font-size: .875rem; font-weight: 700; }
 .album-count { color: var(--muted); font-size: .875rem; }
 .artwork:hover { transform: translateY(-3px); border-color: var(--ocean); }
 .artwork img { display: block; width: 100%; height: auto; background: #e5f2f8; }
 .art-text { display: block; padding: .68rem .9rem; }
-.art-caption { display: block; font-weight: 700; line-height: 1.4; }
-.art-location { position: absolute; top: .65rem; inset-inline-start: .65rem; max-width: calc(100% - 1.3rem); display: inline-flex; align-items: center; gap: .3rem; padding: .32rem .58rem; border-radius: 999px; background: #fff; color: var(--strong); font-size: .875rem; font-weight: 700; line-height: 1.25; }
+.art-caption { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; overflow-wrap: anywhere; font-weight: 700; line-height: 1.4; }
+.art-location { display: inline-flex; align-items: flex-start; gap: .3rem; max-width: 100%; margin-bottom: .45rem; padding: .32rem .58rem; border-radius: .55rem; background: #dceef8; color: var(--strong); font-size: .875rem; font-weight: 700; line-height: 1.3; overflow-wrap: anywhere; }
 .art-location svg { flex: none; width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .viewer-dialog { width: fit-content; max-width: min(94vw, 72rem); max-height: 93dvh; overflow: auto; border: 1px solid var(--line); border-radius: 1.15rem; padding: .5rem; background: white; color: var(--ink); }
 .viewer-dialog::backdrop { background: #102e46d9; }
-#lightbox img { display: block; max-width: 100%; max-height: 79dvh; object-fit: contain; border-radius: .7rem; }
-#lightbox figcaption { padding: .6rem .8rem; }
+#lightbox { width: min(94vw, 46rem); }
+#lightbox img { display: block; max-width: 100%; max-height: 69dvh; margin-inline: auto; object-fit: contain; border-radius: .7rem; }
+#lightbox figcaption { max-width: 64ch; margin-inline: auto; padding: .65rem .8rem; white-space: pre-wrap; overflow-wrap: anywhere; }
 .viewer-close { position: absolute; top: .75rem; right: .75rem; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: white; font-size: 1.6rem; }
 #note-viewer { width: min(90vw, 42rem); padding: clamp(1.25rem, 4vw, 2rem); }
 #note-viewer-title { padding-inline-end: 2.5rem; margin-bottom: .75rem; font: 600 clamp(1.45rem, 4vw, 2rem)/1.15 var(--display); }
